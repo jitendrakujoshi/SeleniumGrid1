@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-12T12:12:44 IST" name="Suite" finished-at="2026-05-12T12:12:55 IST" duration-ms="11022">
+    <groups>
+    </groups>
+    <test started-at="2026-05-12T12:12:44 IST" name="Test" finished-at="2026-05-12T12:12:55 IST" duration-ms="11022">
+      <class name="grid.GoogleTest1">
+        <test-method signature="HomePageClick()[pri:0, instance:grid.GoogleTest1@747ddf94]" started-at="2026-05-12T12:12:44 IST" name="HomePageClick" finished-at="2026-05-12T12:12:48 IST" duration-ms="4232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- HomePageClick -->
+      </class> <!-- grid.GoogleTest1 -->
+      <class name="grid.Rastest">
+        <test-method signature="HomePageClick()[pri:0, instance:grid.Rastest@42a48628]" started-at="2026-05-12T12:12:44 IST" name="HomePageClick" finished-at="2026-05-12T12:12:55 IST" duration-ms="10965" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- HomePageClick -->
+      </class> <!-- grid.Rastest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
